@@ -122,12 +122,12 @@ print(akunUtama.get_saldo())
 
 
 
-print("======== Propert GETTER SETTER =========")
+print("======== Property GETTER SETTER =========")
 # @property buat kita nandain kalo function itu bisa di pake kayak Attribute  
 class KategoriBarang : 
     _nama = "" 
     
-    # se olah olah ini jadi get 
+    # se olah olah ini jadi getter 
     @property
     def name(self): 
         return self._nama
@@ -141,12 +141,10 @@ class KategoriBarang :
 barang1 = KategoriBarang()
 
 # Karen udah pake Get set dia jadinya bkn kayak akses Attribute 
-barang1.name = "laptop" 
+barang1.name = "Laptop" 
 print(barang1.name)
 
 
-# MINTA SOAL GETTER SETTER ke CHAT GPT 
-    
     
 
 
