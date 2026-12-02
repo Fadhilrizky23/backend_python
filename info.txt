@@ -1,3 +1,7 @@
 Push : git push -u origin main 
 Pull : git pull origin main 
+rebase : git rebase origin/dev 
+lihat riwayat commit : git log --oneline --graph -10
+
+
 
