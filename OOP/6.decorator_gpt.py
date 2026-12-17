@@ -132,7 +132,7 @@ print(meter1.location)
 print(meter1.serial_number)
 meter2 = WaterMeter("WM-001", 15.75, "jakarta")
 print(meter2.volume)
-meter3 = WaterMeter("WM-001", 1000, "jakarta")
+meter3 = WaterMeter("WM-001", 1, "jakarta")
 print(meter3.volume)
 
 
