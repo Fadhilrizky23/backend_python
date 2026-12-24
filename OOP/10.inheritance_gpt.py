@@ -4,9 +4,9 @@ print("======== SOAL 1 =========")
 
 class Wallet : 
     
-    def __init__(self,owner,balance):
-        self.owner = owner
-        self.balance = balance
+    def __init__(self,__owner,__balance):
+        self.owner = __owner
+        self.balance = __balance
         
     def top_up(self,amount):
         if amount > 0 : 
