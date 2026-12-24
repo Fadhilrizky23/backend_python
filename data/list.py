@@ -8,7 +8,7 @@ for data in angka :
     print(data) 
 
 
-nama = ["Lea","Alice","Anggie"]
+nama = ["andi","Budi","Herman"]
 
 for x in range(len(nama)):
     print(nama[x]) 
