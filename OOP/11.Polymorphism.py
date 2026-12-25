@@ -115,7 +115,6 @@ print("======== ABSTRACT BASE CLASS  ========")
 
 
 class Shape(ABC) : 
-    
     @abstractmethod #tidak ada implementasi dari method area 
     def area(self):
         pass
@@ -153,4 +152,4 @@ for i in shape :
 # Sistem pembayaran ( CC, Transfer, Ewallet )
 # Format File ( PDF, WORD, EXCEL )
 # Jembatan ke sistem basis data 
-# Notifikasi ( Email, sms, wa , push notif )
+# Notifikasi ( Email, sms, wa , push notif ) 
