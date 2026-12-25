@@ -72,12 +72,85 @@ def operasikan_kendaraan(kendaraan):
     kendaraan.start()
 
 list_kendaraan = [
-    Mobil(),
-    Motor(),
-    Perahu()
+    Mobil(), #Objek dibuat disini 
+    Motor(), #Objek dibuat disini 
+    Perahu() #Objek dibuat disini 
 ] 
 
 print(list_kendaraan)
 
 for a in list_kendaraan : 
-    operasikan_kendaraan(a)
+    operasikan_kendaraan(a) 
+    
+    
+# Operator Overloading 
+# Menggunakan Magic Method 
+
+print("======== MAGIC METHOD ========")
+
+class Apple : 
+    def __init__(self,jumlah):
+        self.jumlah = jumlah    
+    
+    def __add__(self, other):
+        return Apple(self.jumlah + other.jumlah) 
+    
+    def __str__(self):
+        return f"Jumlah Apple :{self.jumlah}" 
+    
+
+Apple1 = Apple(10)
+Apple2 = Apple(5)
+Apple3 = Apple1 + Apple2 
+print(Apple3) 
+
+
+# Abstract Base Class ( ABC ) 
+# Subclass di paksa implementasi Method yang ada di parent nya, jadi di parent nya gak ada implementasinya 
+# untuk nandai kita pake @abstractmethod di decorator nya 
+from abc import ABC,abstractmethod 
+import math
+
+print("======== ABSTRACT BASE CLASS  ========")
+
+
+class Shape(ABC) : 
+    
+    @abstractmethod #tidak ada implementasi dari method area 
+    def area(self):
+        pass
+
+
+class Rectangle(Shape):
+    def __init__(self,length,width):
+        self.length = length
+        self.width = width 
+
+    def area(self):
+        return self.width * self.length 
+
+
+class Circle(Shape):
+    def __init__(self,radius):
+        self.radius = radius 
+    
+    def area(self):
+        return math.pi * self.radius ** 2 
+        
+
+shape = [
+    Rectangle(5,2), #Objek dibuat disini 
+    Circle(2) #Objek dibuat disini 
+        ] 
+
+for i in shape : 
+    print(f"Area is {i.area()}") 
+    
+
+# Kapan di pake nya  ? 
+# Multiple class dengan interface yang sama tapi behavior berbeda 
+
+# Sistem pembayaran ( CC, Transfer, Ewallet )
+# Format File ( PDF, WORD, EXCEL )
+# Jembatan ke sistem basis data 
+# Notifikasi ( Email, sms, wa , push notif )
